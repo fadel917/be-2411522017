@@ -30,7 +30,7 @@ app.get('/health', async (req, res) => {
       message: 'Backend is running, but database is not connected',
       database: 'disconnected',
       student: {
-        name: 'Nama Lengkap Kamu',
+        name: 'Fadel A.Rahman',
         nim: '2411522017'
       }
     });
